@@ -1,4 +1,8 @@
 {"updated": "2026-12-23", "days": 30, "jobs": [
+{"title": "Project Manager Program Management Office", "company": "VADsoft Pvt Ltd", "area": "lk", "id": "4503580554", "date": "2026-12-23", "intern": false},
+{"title": "Associate Lead, Software Engineer", "company": "Thomson Reuters", "area": "lk", "id": "4376092074", "date": "2026-12-23", "intern": false},
+{"title": "Stage -SYSOps (F/H)", "company": "Worldline", "area": "remote", "id": "4505189561", "date": "2026-12-23", "intern": true},
+{"title": "Mobile Application Developer Intern", "company": "Sri Lanka IT Training Foundation (SLITT Foundation)", "area": "lk", "id": "4504640970", "date": "2026-12-23", "intern": true},
 {"title": "Social Media Marketing Intern", "company": "SriLor", "area": "lk", "id": "4504643148", "date": "2026-12-23", "intern": true},
 {"title": "Management Intern", "company": "Ebenezer Double Edged Solutions Pvt Ltd", "area": "lk", "id": "4504624831", "date": "2026-12-23", "intern": true},
 {"title": "Intern, Software Engineer (DevOps)", "company": "Autodesk", "area": "remote", "id": "4494702225", "date": "2026-12-23", "intern": true},
@@ -398,7 +402,6 @@
 {"title": "Tour Coordinator Intern", "company": "O Holiday Travels", "area": "lk", "id": "4497376589", "date": "2026-12-04", "intern": true},
 {"title": "Intern/Junior Paraplanner", "company": "Advice Lab", "area": "lk", "id": "4496130039", "date": "2026-12-04", "intern": true},
 {"title": "Production And Vendor Coordination Intern", "company": "Cherish Luxury Pvt Ltd", "area": "lk", "id": "4497567584", "date": "2026-12-04", "intern": true},
-{"title": "Associate Lead, Software Engineer", "company": "Thomson Reuters", "area": "lk", "id": "4376092074", "date": "2026-12-04", "intern": false},
 {"title": "Senior Software Engineer - Java/Spring-Boot/AI", "company": "Sysco LABS Sri Lanka", "area": "lk", "id": "4498508399", "date": "2026-12-04", "intern": false},
 {"title": "Cloud Ops Engineer", "company": "Kaleris", "area": "lk", "id": "4489044574", "date": "2026-12-04", "intern": false},
 {"title": "Software Development Engineer Intern", "company": "LH2 AI Labs", "area": "remote", "id": "4496120469", "date": "2026-12-04", "intern": true},
