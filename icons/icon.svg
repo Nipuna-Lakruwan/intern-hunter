@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="12" y="12" width="488" height="488" rx="104" fill="#15804f" stroke="#15201a" stroke-width="24"/>
+  <!-- magnifier -->
+  <circle cx="222" cy="214" r="98" fill="none" stroke="#eef1ea" stroke-width="34"/>
+  <line x1="292" y1="286" x2="382" y2="376" stroke="#eef1ea" stroke-width="40" stroke-linecap="round"/>
+  <!-- checkmark inside the lens: a found match -->
+  <path d="M182 214l28 30 52-58" fill="none" stroke="#eef1ea" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
