@@ -7,7 +7,7 @@ Recent internships and jobs in Sri Lanka, plus a CV checker that runs entirely i
 ## What it does
 
 - **Job board.** Browse internships and jobs found in the last 30 days. Search by title or company, and filter by type and
-  location. Each one links to the original LinkedIn listing.
+  location. Each one links to the original listing on LinkedIn or [ITPro.lk](https://itpro.lk/).
 - **CV checker.** Paste your CV and a job description to see which skills match, which are missing, and how to improve
   the wording.
 
@@ -43,4 +43,4 @@ remove a listing are welcome as issues.
 
 ## License
 
-The code is MIT. Job titles and company names belong to their owners. Not affiliated with LinkedIn.
+The code is MIT. Job titles and company names belong to their owners. Not affiliated with LinkedIn or ITPro.lk.

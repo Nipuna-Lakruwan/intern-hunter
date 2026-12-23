@@ -42,14 +42,19 @@ function applyFilters() {
   $("count").textContent = filtered.length.toLocaleString() + " job" + (filtered.length === 1 ? "" : "s");
 }
 
+const jobLink = (j) => /^https:\/\/itpro\.lk\/job\/\d+\/[a-z0-9-]*\/?$/.test(j.url || "")
+  ? { href: j.url, site: "ITPro.lk" }
+  : { href: `https://www.linkedin.com/jobs/view/${encodeURIComponent(j.id)}/`, site: "LinkedIn" };
+
 function renderMore() {
   const slice = filtered.slice(shown, shown + PAGE);
   const html = slice.map((j) => {
     const tag = j.intern && $("fType").value === "all" ? '<span class="tag">Internship</span>' : "";
-    return `<a class="job" href="https://www.linkedin.com/jobs/view/${encodeURIComponent(j.id)}/" target="_blank" rel="noopener noreferrer">
+    const { href, site } = jobLink(j);
+    return `<a class="job" href="${href}" target="_blank" rel="noopener noreferrer">
       <div class="job-main">
         <div class="job-title">${esc(j.title)} ${tag}</div>
-        <div class="job-meta">${esc(j.company)} · ${j.area === "lk" ? "Sri Lanka" : "Overseas remote"}</div>
+        <div class="job-meta">${esc(j.company)} · ${j.area === "lk" ? "Sri Lanka" : "Overseas remote"} · ${site}</div>
       </div>
       <div class="job-side"><span class="job-date">${ago(j.date)}</span><span class="apply">View job →</span></div>
     </a>`;
@@ -94,7 +99,7 @@ fetch("data/jobs.json")
   .then((d) => {
     JOBS = d.jobs;
     applyFilters();
-    $("dataNote").textContent = `Last updated ${d.updated}. Shows public LinkedIn listings found in the ${d.days} days before that. Some may already be closed.`;
+    $("dataNote").textContent = `Last updated ${d.updated}. Shows public listings from LinkedIn and ITPro.lk found in the ${d.days} days before that. Some may already be closed.`;
     if (daysAgo(d.updated) > 14) {
       $("staleNote").textContent = `This list was last updated ${daysAgo(d.updated)} days ago, so many of these jobs may be closed.`;
       $("staleNote").classList.remove("hidden");
