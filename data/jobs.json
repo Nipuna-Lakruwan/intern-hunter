@@ -1,4 +1,8 @@
 {"updated": "2026-12-26", "days": 30, "jobs": [
+{"title": "Digital Media Intership", "company": "Creastation Digital", "area": "lk", "id": "4505275992", "date": "2026-12-26", "intern": false},
+{"title": "Accounting Data Operation Executive - 6 Months Contract", "company": "OSOME", "area": "lk", "id": "4504508561", "date": "2026-12-26", "intern": false},
+{"title": "Associate Engineer - Network & Security", "company": "NGN Global (Private) Limited", "area": "lk", "id": "itpro-16228", "date": "2026-12-26", "intern": false, "url": "https://itpro.lk/job/16228/associate-engineer-network-security-at-ngn-global-private-limited/"},
+{"title": "Software Engineering Intern - Fullstack (x/f/m) - Paris", "company": "Doctolib", "area": "remote", "id": "4490391551", "date": "2026-12-26", "intern": true},
 {"title": "Advertising agency operatios manager", "company": "Visual Studios Plus", "area": "lk", "id": "4505274494", "date": "2026-12-26", "intern": false},
 {"title": "Software Engineer | $50-$100/hr Remote", "company": "Remotefolio", "area": "lk", "id": "4498332598", "date": "2026-12-26", "intern": false},
 {"title": "DevOps Software Engineering Intern", "company": "Minitab", "area": "remote", "id": "4497815173", "date": "2026-12-26", "intern": true},
@@ -486,7 +490,6 @@
 {"title": "Software Development Engineer Intern", "company": "LH2 AI Labs", "area": "remote", "id": "4496120469", "date": "2026-12-04", "intern": true},
 {"title": "Intern, Software Engineer - DevOps", "company": "Autodesk", "area": "remote", "id": "4497313672", "date": "2026-12-04", "intern": true},
 {"title": "CPU DevOps Intern for Verification", "company": "Arm", "area": "remote", "id": "4480464396", "date": "2026-12-04", "intern": true},
-{"title": "Software Engineering Intern - Fullstack (x/f/m) - Paris", "company": "Doctolib", "area": "remote", "id": "4490391551", "date": "2026-12-04", "intern": true},
 {"title": "Summer Internship - Software Engineering Intern, Ground & Operations", "company": "Lux Aeterna", "area": "remote", "id": "4498595635", "date": "2026-12-04", "intern": true},
 {"title": "Senior Executive - Financial Planning & Analysis", "company": "NEXT Ventures", "area": "lk", "id": "4497151218", "date": "2026-12-04", "intern": false},
 {"title": "Senior Executive - Revenue Operations", "company": "Axonect", "area": "lk", "id": "4498139050", "date": "2026-12-04", "intern": false},
