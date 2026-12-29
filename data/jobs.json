@@ -1,4 +1,10 @@
-{"updated": "2026-12-28", "days": 30, "jobs": [
+{"updated": "2026-12-29", "days": 30, "jobs": [
+{"title": "Junior Executive - Procurement & Logistics", "company": "SLP Group", "area": "lk", "id": "4505573921", "date": "2026-12-29", "intern": false},
+{"title": "Finance & Operations Intern", "company": "Emojot", "area": "lk", "id": "4504625912", "date": "2026-12-29", "intern": true},
+{"title": "Company Secretarial - Intern", "company": "Baker Tilly Sri Lanka", "area": "lk", "id": "4505566730", "date": "2026-12-29", "intern": true},
+{"title": "Project / Operations Manager", "company": "Visual Studios Plus", "area": "lk", "id": "4505809027", "date": "2026-12-29", "intern": false},
+{"title": "Intern - Management (Operations & Growth)", "company": "IDET - Institute of Digital Engineering Technology", "area": "lk", "id": "4505809787", "date": "2026-12-29", "intern": true},
+{"title": "Software Engineer Intern (Media Engine) - 2027 Summer", "company": "TikTok", "area": "remote", "id": "4504901632", "date": "2026-12-29", "intern": true},
 {"title": "DevOps Engineer Intern", "company": "Kangaro Tech", "area": "lk", "id": "itpro-16244", "date": "2026-12-28", "intern": true, "url": "https://itpro.lk/job/16244/devops-engineer-intern-at-kangaro-tech/"},
 {"title": "Sales Associate", "company": "Gluck Global Pvt Ltd", "area": "lk", "id": "itpro-16250", "date": "2026-12-28", "intern": false, "url": "https://itpro.lk/job/16250/sales-associate-at-gluck-global-pvt-ltd/"},
 {"title": "Software Engineer Intern", "company": "SoftedgeLab", "area": "lk", "id": "itpro-16245", "date": "2026-12-28", "intern": true, "url": "https://itpro.lk/job/16245/software-engineer-intern-at-softedgelab/"},
@@ -627,16 +633,5 @@
 {"title": "Business Development Consultant - Fintech Associate intern", "company": "Clobe (Pvt) Ltd", "area": "lk", "id": "4495606165", "date": "2026-11-29", "intern": true},
 {"title": "Digital Marketing Intern", "company": "Visual Studios Plus", "area": "lk", "id": "4495396706", "date": "2026-11-29", "intern": true},
 {"title": "投研系统开发实习生(A191587)", "company": "顽岩资产", "area": "remote", "id": "4494270235", "date": "2026-11-29", "intern": true},
-{"title": "DevOps Engineer Internship", "company": "Datakeen", "area": "remote", "id": "4493681562", "date": "2026-11-29", "intern": true},
-{"title": "Assistant Manager- Technical (civil)", "company": "QJ Quartz Stone Sri Lanka", "area": "lk", "id": "4495365489", "date": "2026-11-28", "intern": false},
-{"title": "PAID INTERNSHIP", "company": "Brit Education", "area": "lk", "id": "4495386228", "date": "2026-11-28", "intern": true},
-{"title": "SEO / Paid Media Intern", "company": "Visual Studios Plus", "area": "lk", "id": "4495322476", "date": "2026-11-28", "intern": true},
-{"title": "Business Development Intern", "company": "Black River Capital", "area": "lk", "id": "4495097631", "date": "2026-11-28", "intern": true},
-{"title": "GDS UKI Technology & Reporting Clients & Industries Senior Associate", "company": "EY", "area": "lk", "id": "4495038788", "date": "2026-11-28", "intern": false},
-{"title": "Technical Officer", "company": "QJ Quartz Stone Sri Lanka", "area": "lk", "id": "4495370181", "date": "2026-11-28", "intern": false},
-{"title": "Project Coordinator - Construction", "company": "QJ Quartz Stone Sri Lanka", "area": "lk", "id": "4495354636", "date": "2026-11-28", "intern": false},
-{"title": "Intern - Digital Marketing", "company": "Visual Studios Plus", "area": "lk", "id": "4495369191", "date": "2026-11-28", "intern": true},
-{"title": "Operations Management Intern", "company": "Acetle", "area": "lk", "id": "4495357650", "date": "2026-11-28", "intern": true},
-{"title": "Full-stack Developer", "company": "Inhova Technologies", "area": "remote", "id": "4495372102", "date": "2026-11-28", "intern": false},
-{"title": "Stage PFE - Développeur Full Stack Go / Next.js - Paris, Station F", "company": "Y STRATEGIE", "area": "remote", "id": "4495347775", "date": "2026-11-28", "intern": true}
+{"title": "DevOps Engineer Internship", "company": "Datakeen", "area": "remote", "id": "4493681562", "date": "2026-11-29", "intern": true}
 ]}
