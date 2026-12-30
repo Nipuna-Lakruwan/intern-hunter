@@ -1,4 +1,9 @@
-{"updated": "2026-12-29", "days": 30, "jobs": [
+{"updated": "2026-12-30", "days": 30, "jobs": [
+{"title": "Intern", "company": "Althia Health Uni", "area": "lk", "id": "4506285600", "date": "2026-12-30", "intern": true},
+{"title": "Intern - Company Secretarial", "company": "Baker Tilly Sri Lanka", "area": "lk", "id": "4506289455", "date": "2026-12-30", "intern": true},
+{"title": "Project Engineer", "company": "Company Name (Withheld)", "area": "lk", "id": "4506277854", "date": "2026-12-30", "intern": false},
+{"title": "Full Stack Developer Internship", "company": "NXUS", "area": "remote", "id": "4504724979", "date": "2026-12-30", "intern": true},
+{"title": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)", "company": "BioSpace", "area": "remote", "id": "4505915293", "date": "2026-12-30", "intern": true},
 {"title": "IT Support Intern", "company": "Kerner Norland", "area": "lk", "id": "itpro-16261", "date": "2026-12-29", "intern": true, "url": "https://itpro.lk/job/16261/it-support-intern-at-kerner-norland/"},
 {"title": "Business Analyst", "company": "Kaizen AI", "area": "lk", "id": "4506246446", "date": "2026-12-29", "intern": false},
 {"title": "Digital Marketing Executive - Intern", "company": "iCode Solutions (Pvt) Ltd", "area": "lk", "id": "4506238769", "date": "2026-12-29", "intern": true},
@@ -496,7 +501,6 @@
 {"title": "Officer, Industrial Engineering", "company": "Coats", "area": "lk", "id": "4499823851", "date": "2026-12-08", "intern": false},
 {"title": "Program Analyst - EIT", "company": "WNS", "area": "lk", "id": "4490642963", "date": "2026-12-08", "intern": false},
 {"title": "Executive Planning", "company": "WPP Media", "area": "lk", "id": "4419665811", "date": "2026-12-08", "intern": false},
-{"title": "Intern - Company Secretarial", "company": "Baker Tilly Sri Lanka", "area": "lk", "id": "4497406692", "date": "2026-12-08", "intern": true},
 {"title": "Business Operations Intern", "company": "Syncora IT", "area": "lk", "id": "4499006914", "date": "2026-12-08", "intern": true},
 {"title": "Intern - Project Management", "company": "ZILLIONe", "area": "lk", "id": "4500005803", "date": "2026-12-08", "intern": true},
 {"title": "Senior .Net Engineer", "company": "Mitra AI", "area": "lk", "id": "4496897982", "date": "2026-12-08", "intern": false},
@@ -655,16 +659,5 @@
 {"title": "Business Development Intern", "company": "Irusri Group", "area": "lk", "id": "4495698833", "date": "2026-11-30", "intern": true},
 {"title": "Intern", "company": "Norah (Pvt) Ltd", "area": "lk", "id": "4495696997", "date": "2026-11-30", "intern": true},
 {"title": "Senior AI Engineer - Support", "company": "Skaleart", "area": "lk", "id": "4494934304", "date": "2026-11-30", "intern": false},
-{"title": "Software Engineer Intern (AI/ML)", "company": "Studyingermany.lk (Pvt) Ltd", "area": "lk", "id": "4495693523", "date": "2026-11-30", "intern": true},
-{"title": "Internship in Outbound Sales and Business Administration ( 1 Year)", "company": "Studyingermany.lk (Pvt) Ltd", "area": "lk", "id": "4495600757", "date": "2026-11-29", "intern": true},
-{"title": "Intern - Sales and Marketing", "company": "Bright Wave Innovations (Pvt) Ltd", "area": "lk", "id": "4496096304", "date": "2026-11-29", "intern": true},
-{"title": "Management Trainee", "company": "Royal Realty Services (Pvt) Ltd", "area": "lk", "id": "4495612623", "date": "2026-11-29", "intern": true},
-{"title": "Associate Technical Lead - Data Engineering", "company": "InTalent Asia", "area": "lk", "id": "4496070420", "date": "2026-11-29", "intern": false},
-{"title": "AI Engineer (Applied Generative AI)", "company": "Mind Plus", "area": "lk", "id": "4494293061", "date": "2026-11-29", "intern": false},
-{"title": "Software Engineer Intern - Summer 2027", "company": "Motorola Solutions", "area": "remote", "id": "4472081272", "date": "2026-11-29", "intern": true},
-{"title": "Developer Tools DevOps Engineering Intern - 2027", "company": "NVIDIA", "area": "remote", "id": "4479636837", "date": "2026-11-29", "intern": true},
-{"title": "Business Development Consultant - Fintech Associate intern", "company": "Clobe (Pvt) Ltd", "area": "lk", "id": "4495606165", "date": "2026-11-29", "intern": true},
-{"title": "Digital Marketing Intern", "company": "Visual Studios Plus", "area": "lk", "id": "4495396706", "date": "2026-11-29", "intern": true},
-{"title": "投研系统开发实习生(A191587)", "company": "顽岩资产", "area": "remote", "id": "4494270235", "date": "2026-11-29", "intern": true},
-{"title": "DevOps Engineer Internship", "company": "Datakeen", "area": "remote", "id": "4493681562", "date": "2026-11-29", "intern": true}
+{"title": "Software Engineer Intern (AI/ML)", "company": "Studyingermany.lk (Pvt) Ltd", "area": "lk", "id": "4495693523", "date": "2026-11-30", "intern": true}
 ]}
