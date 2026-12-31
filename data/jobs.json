@@ -1,4 +1,13 @@
-{"updated": "2026-12-30", "days": 30, "jobs": [
+{"updated": "2026-12-31", "days": 30, "jobs": [
+{"title": "Finance Intern", "company": "Company Name (Withheld)", "area": "lk", "id": "4506591586", "date": "2026-12-31", "intern": true},
+{"title": "Financial Analyst Intern", "company": "EPR GROUPERS", "area": "lk", "id": "4506700323", "date": "2026-12-31", "intern": true},
+{"title": "Project Management Intern", "company": "Irusri Group", "area": "lk", "id": "4506590481", "date": "2026-12-31", "intern": true},
+{"title": "Software Engineer", "company": "Webiosa (PVT) Ltd", "area": "lk", "id": "4506596360", "date": "2026-12-31", "intern": false},
+{"title": "Software Engineer", "company": "Zeepty", "area": "remote", "id": "4506538065", "date": "2026-12-31", "intern": false},
+{"title": "SDE Intern - Backend & AI Engineering", "company": "Plum", "area": "remote", "id": "4505385304", "date": "2026-12-31", "intern": true},
+{"title": "Back End Developer", "company": "Xander Continental LLP", "area": "remote", "id": "4506584794", "date": "2026-12-31", "intern": false},
+{"title": "Full Stack Development Internship in Mumbai", "company": "Quick Alert Ai", "area": "remote", "id": "4507544303", "date": "2026-12-31", "intern": true},
+{"title": "Software Engineer Intern", "company": "Trace3", "area": "remote", "id": "4498655647", "date": "2026-12-31", "intern": true},
 {"title": "Senior Associate - Operations", "company": "WNS", "area": "lk", "id": "4012628181", "date": "2026-12-30", "intern": false},
 {"title": "Program Analyst - EIT", "company": "WNS", "area": "lk", "id": "4490642963", "date": "2026-12-30", "intern": false},
 {"title": "Volunteer Internship in Social Work", "company": "Assist Her Task Force", "area": "lk", "id": "4506544234", "date": "2026-12-30", "intern": true},
@@ -376,7 +385,6 @@
 {"title": "Developer", "company": "Oceans Talent", "area": "lk", "id": "4502649835", "date": "2026-12-16", "intern": false},
 {"title": "Automation Engineer", "company": "Dijital Team", "area": "lk", "id": "4495061517", "date": "2026-12-16", "intern": false},
 {"title": "Backend Engineer Intern", "company": "Tinder", "area": "remote", "id": "4486995499", "date": "2026-12-16", "intern": true},
-{"title": "Back End Developer", "company": "Xander Continental LLP", "area": "remote", "id": "4501495709", "date": "2026-12-16", "intern": false},
 {"title": "Stage - Développeur fullstack - F/H", "company": "Schneider Electric", "area": "remote", "id": "4500679750", "date": "2026-12-16", "intern": true},
 {"title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027", "company": "Capital One", "area": "remote", "id": "4502702402", "date": "2026-12-16", "intern": true},
 {"title": "Azure AKS DevOps Intern", "company": "Oceaneering", "area": "remote", "id": "4477433425", "date": "2026-12-16", "intern": true},
@@ -497,7 +505,6 @@
 {"title": "Marketing Intern", "company": "Alumex PLC", "area": "lk", "id": "4499340779", "date": "2026-12-09", "intern": true},
 {"title": "Business Coordnator Intern", "company": "Mind Plus", "area": "lk", "id": "4497969952", "date": "2026-12-09", "intern": true},
 {"title": "Events Intern", "company": "Kai Stays", "area": "lk", "id": "4499336301", "date": "2026-12-09", "intern": true},
-{"title": "Project Management Intern", "company": "Irusri Group", "area": "lk", "id": "4499318297", "date": "2026-12-09", "intern": true},
 {"title": "Support Engineer - L2", "company": "LOLC Technologies", "area": "lk", "id": "4499314441", "date": "2026-12-09", "intern": false},
 {"title": "Pre-Sales Solutions Support", "company": "blueAPACHE", "area": "lk", "id": "4499227355", "date": "2026-12-09", "intern": false},
 {"title": "Senior BigCommerce Engineer", "company": "MYTech Jobs Pvt Ltd", "area": "lk", "id": "4499375138", "date": "2026-12-09", "intern": false},
@@ -668,14 +675,5 @@
 {"title": "Back End Developer", "company": "Interview Kickstart", "area": "remote", "id": "4495962409", "date": "2026-12-01", "intern": false},
 {"title": "YTD - Stage PFE Développeur Software F/H", "company": "VINCI Energies", "area": "remote", "id": "4494653782", "date": "2026-12-01", "intern": true},
 {"title": "Cloud Applications Development Intern", "company": "Shure", "area": "remote", "id": "4461384848", "date": "2026-12-01", "intern": true},
-{"title": "Software Engineer Intern", "company": "Lockheed Martin", "area": "remote", "id": "4493022546", "date": "2026-12-01", "intern": true},
-{"title": "Business Analyst", "company": "JFS Holdings Limited", "area": "lk", "id": "4495694982", "date": "2026-11-30", "intern": false},
-{"title": "Business Operations Specialist", "company": "Oceans Talent", "area": "lk", "id": "4496304985", "date": "2026-11-30", "intern": false},
-{"title": "Production Coordinator", "company": "Wristband Lanka", "area": "lk", "id": "4495698783", "date": "2026-11-30", "intern": false},
-{"title": "Marketing Intern", "company": "Kingslake", "area": "lk", "id": "4495900088", "date": "2026-11-30", "intern": true},
-{"title": "Intern - Paraplanning", "company": "Mint Business Solutions", "area": "lk", "id": "4495909288", "date": "2026-11-30", "intern": true},
-{"title": "Business Development Intern", "company": "Irusri Group", "area": "lk", "id": "4495698833", "date": "2026-11-30", "intern": true},
-{"title": "Intern", "company": "Norah (Pvt) Ltd", "area": "lk", "id": "4495696997", "date": "2026-11-30", "intern": true},
-{"title": "Senior AI Engineer - Support", "company": "Skaleart", "area": "lk", "id": "4494934304", "date": "2026-11-30", "intern": false},
-{"title": "Software Engineer Intern (AI/ML)", "company": "Studyingermany.lk (Pvt) Ltd", "area": "lk", "id": "4495693523", "date": "2026-11-30", "intern": true}
+{"title": "Software Engineer Intern", "company": "Lockheed Martin", "area": "remote", "id": "4493022546", "date": "2026-12-01", "intern": true}
 ]}
