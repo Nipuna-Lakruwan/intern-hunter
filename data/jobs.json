@@ -1,4 +1,11 @@
-{"updated": "2026-12-31", "days": 30, "jobs": [
+{"updated": "2027-01-01", "days": 30, "jobs": [
+{"title": "Senior AI Engineer", "company": "Gallagher", "area": "lk", "id": "4443608705", "date": "2027-01-01", "intern": false},
+{"title": "Digital Marketing Intern", "company": "CeyChain Labs", "area": "lk", "id": "4506765372", "date": "2027-01-01", "intern": true},
+{"title": "Civil Engineering Intern", "company": "Aslatis", "area": "lk", "id": "4506715996", "date": "2027-01-01", "intern": true},
+{"title": "Governance Associate", "company": "Teceze Jaffna", "area": "lk", "id": "4506700618", "date": "2027-01-01", "intern": false},
+{"title": "后端开发实习生(26届转正)", "company": "深圳市网是科技有限公司", "area": "remote", "id": "4505788012", "date": "2027-01-01", "intern": true},
+{"title": "STAGE - Ingénieur DevOps & Conteneurisation de Systèmes de Communications - F/H", "company": "Thales", "area": "remote", "id": "4484227282", "date": "2027-01-01", "intern": true},
+{"title": "Stage - Mise en oeuvre intégration continue (CI) - Cyber f/h", "company": "Siemens", "area": "remote", "id": "4484105562", "date": "2027-01-01", "intern": true},
 {"title": "Software Engineering Research Intern / Associate", "company": "Alphintra", "area": "lk", "id": "itpro-16290", "date": "2026-12-31", "intern": true, "url": "https://itpro.lk/job/16290/software-engineering-research-intern-associate-at-alphintra/"},
 {"title": "YT Media & Project Manager", "company": "TechZnap Innovative Solutions", "area": "lk", "id": "4505764225", "date": "2026-12-31", "intern": false},
 {"title": "Internship - Private Markets", "company": "Acuity Analytics", "area": "lk", "id": "4506696971", "date": "2026-12-31", "intern": true},
@@ -456,7 +463,6 @@
 {"title": "DevOps Engineer Intern", "company": "MediNex Workforce", "area": "remote", "id": "4500911897", "date": "2026-12-14", "intern": true},
 {"title": "Software Engineering - Summer 2027 Internships", "company": "Rivian", "area": "remote", "id": "4476867317", "date": "2026-12-14", "intern": true},
 {"title": "Engineer - Technical Program Management (m/f/d)", "company": "Variosystems", "area": "lk", "id": "4422361707", "date": "2026-12-13", "intern": false},
-{"title": "后端开发实习生(26届转正)", "company": "深圳市网是科技有限公司", "area": "remote", "id": "4499573975", "date": "2026-12-13", "intern": true},
 {"title": "Product Specialist", "company": "i-Context Pty Limited", "area": "lk", "id": "4499635840", "date": "2026-12-12", "intern": false},
 {"title": "Field Operations Associate - Bar Reef Seascape", "company": "IUCN World Commission on Environmental Law", "area": "lk", "id": "4501347442", "date": "2026-12-12", "intern": false},
 {"title": "Field Operations Associate - Kayankerni Seascape", "company": "IUCN World Commission on Environmental Law", "area": "lk", "id": "4501345456", "date": "2026-12-12", "intern": false},
@@ -493,7 +499,6 @@
 {"title": "Cloud Developer Intern", "company": "Hewlett Packard Enterprise", "area": "remote", "id": "4501312540", "date": "2026-12-11", "intern": true},
 {"title": "Backend Software Engineering Intern 2027", "company": "Verkada", "area": "remote", "id": "4459086087", "date": "2026-12-11", "intern": true},
 {"title": "Stage - Mise en oeuvre intégration continue (CI) f/h", "company": "Siemens", "area": "remote", "id": "4484911610", "date": "2026-12-11", "intern": true},
-{"title": "Stage - Mise en oeuvre intégration continue (CI) - Cyber f/h", "company": "Siemens", "area": "remote", "id": "4484105562", "date": "2026-12-11", "intern": true},
 {"title": "STAGE - Ingénieur DEVOPS Infrastructure et Système - F/H", "company": "Thales", "area": "remote", "id": "4484071358", "date": "2026-12-11", "intern": true},
 {"title": "Summer 2027 Software Engineering Internship", "company": "T-Mobile", "area": "remote", "id": "4499075033", "date": "2026-12-11", "intern": true},
 {"title": "Graduate Associate (Cyber Security)", "company": "LSEG", "area": "lk", "id": "4492147775", "date": "2026-12-11", "intern": false},
@@ -679,16 +684,5 @@
 {"title": "DevOps Engineering Intern", "company": "Sonio", "area": "remote", "id": "4496719166", "date": "2026-12-02", "intern": true},
 {"title": "Full Stack Development Intern", "company": "SNB Innovations", "area": "remote", "id": "4496658458", "date": "2026-12-02", "intern": true},
 {"title": "Quantitative Research Intern", "company": "Talent Edge Global", "area": "lk", "id": "4496279346", "date": "2026-12-02", "intern": true},
-{"title": "Intern - Artificial Intelligence (AI)", "company": "HSBC", "area": "lk", "id": "4496353192", "date": "2026-12-02", "intern": true},
-{"title": "Associate Technical Business Analyst Lead", "company": "Mitra AI", "area": "lk", "id": "4495937456", "date": "2026-12-01", "intern": false},
-{"title": "Business Analyst", "company": "Antler Holdings", "area": "lk", "id": "4495945283", "date": "2026-12-01", "intern": false},
-{"title": "Civil Design Engineer", "company": "Studio Manific (PVT) LTD", "area": "lk", "id": "4495601916", "date": "2026-12-01", "intern": false},
-{"title": "Project Executive", "company": "Mind Plus", "area": "lk", "id": "4494525020", "date": "2026-12-01", "intern": false},
-{"title": "Java Engineers - Multiple Seniority Levels", "company": "99x", "area": "lk", "id": "4496310747", "date": "2026-12-01", "intern": false},
-{"title": "Associate Lead - Software Engineering", "company": "Axonect", "area": "lk", "id": "4493649856", "date": "2026-12-01", "intern": false},
-{"title": "Software Engineer Intern", "company": "EbuzzAI", "area": "remote", "id": "4495903453", "date": "2026-12-01", "intern": true},
-{"title": "Back End Developer", "company": "Interview Kickstart", "area": "remote", "id": "4495962409", "date": "2026-12-01", "intern": false},
-{"title": "YTD - Stage PFE Développeur Software F/H", "company": "VINCI Energies", "area": "remote", "id": "4494653782", "date": "2026-12-01", "intern": true},
-{"title": "Cloud Applications Development Intern", "company": "Shure", "area": "remote", "id": "4461384848", "date": "2026-12-01", "intern": true},
-{"title": "Software Engineer Intern", "company": "Lockheed Martin", "area": "remote", "id": "4493022546", "date": "2026-12-01", "intern": true}
+{"title": "Intern - Artificial Intelligence (AI)", "company": "HSBC", "area": "lk", "id": "4496353192", "date": "2026-12-02", "intern": true}
 ]}
